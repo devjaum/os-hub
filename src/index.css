@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background-color: #f3f4f6;
+}
+
+
+@media print {
+
+  .sidebar, .no-print, button, input[type="file"], select {
+    display: none !important;
+  }
+
+  body, #root, main, div {
+    background-color: white !important;
+    color: black !important;
+    height: auto !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  main {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  input, textarea {
+    border: none !important;
+    background: transparent !important;
+    resize: none !important;
+    padding: 0 !important;
+    font-family: serif; 
+  }
+
+  ::placeholder {
+    color: transparent;
+  }
+
+  .print-area {
+    border: 1px solid #000;
+    padding: 20px;
+  }
+}
